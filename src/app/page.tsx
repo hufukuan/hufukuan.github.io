@@ -32,6 +32,14 @@ export default function Home() {
           <h1 className="mb-4 text-5xl font-bold tracking-tight text-slate-900 dark:text-slate-50">
             {profile.name}
           </h1>
+          <p className="mb-2 text-sm font-medium text-slate-600 dark:text-slate-400">Research Interests</p>
+          <div className="mb-6 flex flex-wrap items-center justify-center gap-2">
+            {profile.interests.map((interest) => (
+              <span key={interest} className="rounded-full bg-blue-50 px-3 py-1 text-sm text-blue-700 dark:bg-blue-900/30 dark:text-blue-400">
+                {interest}
+              </span>
+            ))}
+          </div>
           <div className="flex flex-wrap items-center justify-center gap-4 text-sm text-slate-600 dark:text-slate-400">
             <span className="flex items-center gap-2">
               <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -97,7 +105,7 @@ export default function Home() {
         <section id="skills" className="mb-12 scroll-mt-24">
           <h2 className="mb-6 flex items-center gap-3 text-2xl font-semibold text-slate-900 dark:text-slate-50">
             <span className="h-8 w-1 rounded-full bg-cyan-600 dark:bg-cyan-500" />
-            Skills & Interests
+            Skills
           </h2>
           <SkillsSection />
         </section>

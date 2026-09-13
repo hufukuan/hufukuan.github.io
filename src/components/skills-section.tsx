@@ -15,11 +15,11 @@ export default function SkillsSection() {
       </div>
 
       <div className="rounded-lg border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900/50">
-        <h3 className="mb-3 font-semibold text-slate-900 dark:text-slate-50">Interests</h3>
+        <h3 className="mb-3 font-semibold text-slate-900 dark:text-slate-50">Field Work</h3>
         <div className="flex flex-wrap gap-2">
-          {skills.interests.map((interest) => (
-            <span key={interest} className="rounded-full bg-pink-50 px-3 py-1 text-sm text-pink-700 dark:bg-pink-900/30 dark:text-pink-400">
-              {interest}
+          {skills.fieldWork.map((skill) => (
+            <span key={skill} className="rounded-full bg-pink-50 px-3 py-1 text-sm text-pink-700 dark:bg-pink-900/30 dark:text-pink-400">
+              {skill}
             </span>
           ))}
         </div>

@@ -40,6 +40,11 @@ export default function EducationTabs() {
                 {educations[activeIndex].direction}
               </p>
             )}
+            {educations[activeIndex].note && (
+              <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+                {educations[activeIndex].note}
+              </p>
+            )}
           </div>
           <span className="rounded-full bg-slate-100 px-3 py-1.5 text-sm font-medium text-slate-600 dark:bg-slate-800 dark:text-slate-400">
             {educations[activeIndex].period}
@@ -49,6 +54,7 @@ export default function EducationTabs() {
         <div className="mt-6 space-y-4">
           <p className="font-semibold text-slate-900 dark:text-slate-50">GPA: {educations[activeIndex].gpa}</p>
 
+          {educations[activeIndex].courses.length > 0 && (
           <div>
             <p className="mb-3 font-semibold text-slate-900 dark:text-slate-50">Key Courses</p>
             <div className="space-y-2">
@@ -62,6 +68,7 @@ export default function EducationTabs() {
               ))}
             </div>
           </div>
+          )}
         </div>
       </div>
     </div>
