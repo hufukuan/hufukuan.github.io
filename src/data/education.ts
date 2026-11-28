@@ -14,7 +14,7 @@ export const educations = [
     note: 'Joint supervision with Beijing Normal University in Remote Sensing (Supervised by Prof. Jianbo Qi)',
     location: 'China',
     period: 'Sep. 2024 - Present',
-    Weighted Average Score: '89.76/100',
+    gpa: '89.76/100',
     advisors: [
       {
         name: 'Prof. Jingyi Jiang',
@@ -37,7 +37,7 @@ export const educations = [
     note: null,
     location: 'China',
     period: 'Sep. 2020 - Jun. 2024',
-    Weighted Average Score: '88.33/100',
+    gpa: '88.33/100',
     advisors: [] as Advisor[],
     courses: [
       { name: 'Geographic Information System', score: 96.4 },

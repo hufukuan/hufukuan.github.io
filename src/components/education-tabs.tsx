@@ -80,7 +80,7 @@ export default function EducationTabs() {
         </div>
 
         <div className="mt-6 space-y-4">
-          <p className="font-semibold text-slate-900 dark:text-slate-50">GPA: {active.gpa}</p>
+          <p className="font-semibold text-slate-900 dark:text-slate-50">Weighted Average Score: {active.gpa}</p>
 
           {active.courses.length > 0 && (
           <div>
