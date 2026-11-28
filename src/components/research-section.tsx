@@ -31,9 +31,6 @@ export default function ResearchSection() {
           <div className="flex flex-col gap-6 lg:flex-row">
             <div className="min-w-0 flex-1">
               <div className="mb-3 flex flex-wrap items-center gap-3">
-                <span className="flex h-7 w-7 items-center justify-center rounded-full bg-emerald-50 text-xs font-bold text-emerald-700 dark:bg-emerald-900/30 dark:text-emerald-400">
-                  {String(index + 1).padStart(2, '0')}
-                </span>
                 <span className="rounded-full bg-slate-100 px-3 py-1 text-xs font-medium text-slate-600 dark:bg-slate-800 dark:text-slate-400">
                   {research.period}
                 </span>
