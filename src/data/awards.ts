@@ -1,8 +1,8 @@
 // 获奖荣誉配置
 export const awards = [
   { name: 'Third Prize in the Esri Cup Chinese Universities GIS Software Development Contest', year: '2025' },
-  { name: 'First-Class Academic Scholarship in Beijing Forestry University', year: '2025' },
   { name: 'Third Prize in the Career Planning Competition in Beijing Forestry University', year: '2025' },
+  { name: 'First-Class Academic Scholarship in Beijing Forestry University', year: '2024 & 2025' },
   { name: 'Third Prize in the 10th Shanxi Province College Students Innovation and Entrepreneurship Competition', year: '2024' },
   { name: 'Invention Patent Award in Shanxi Agricultural University', year: '2023' },
   { name: 'Third Prize in Shanxi Agricultural University GIS Application Skills Competition', year: '2023' },

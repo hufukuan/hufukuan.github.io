@@ -4,11 +4,12 @@ export const profile = {
   phone: '(+86) 16635424707',
   email: 'hufukuan@bjfu.edu.cn',
   photo: '/photo.jpg',
+  website: 'https://hufukuan.github.io/',
   interests: [
-    'Vegetation 3D RTM',
+    '3D Radiative Transfer',
     'Physics-driven AI Modeling',
     'LiDAR',
-    'Canopy Parameter Inversion',
-    'UAV',
+    'Vegetation Trait',
+    'Spectroscopy',
   ],
 };
