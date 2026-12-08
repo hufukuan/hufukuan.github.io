@@ -5,7 +5,7 @@ export const publications = [
     title:
       'Retrieval of LAI and chlorophyll content over heterogeneous apple orchards using a 3D radiative transfer model acceleration algorithm and PlanetScope imagery',
     info: 'Plant Phenomics, Q1, IF=8.2',
-    status: 'Minor Revision',
+    status: 'Accepted',
   },
   {
     authors: 'Hu, F., Jiang, J., Qi, J., et al.',
