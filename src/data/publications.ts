@@ -11,8 +11,8 @@ export const publications = [
     authors: 'Hu, F., Jiang, J., Qi, J., et al.',
     title:
       'An analytically accelerated 3D radiative transfer model integrating canopy structure, biochemistry, and soil reflectance',
-    info: '',
-    status: 'Submitted',
+    info: 'Remote Sensing of Environment, Q1, IF=12.3',
+    status: 'Under Review',
   },
   {
     authors: 'Jiang, J., Hu, F., Qi, J., et al.',
