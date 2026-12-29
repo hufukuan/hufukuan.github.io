@@ -1,10 +1,21 @@
 // 发表论文配置
-export const publications = [
+export interface PublicationItem {
+  authors: string;
+  year?: string;
+  title: string;
+  info?: string;
+  link?: string;
+  status?: string;
+}
+
+export const publications: PublicationItem[] = [
   {
     authors: 'Hu, F., Chen, Y., Jiang, J., et al.',
+    year: '2026',
     title:
       'Retrieval of LAI and chlorophyll content over heterogeneous apple orchards using a 3D radiative transfer model acceleration algorithm and PlanetScope imagery',
     info: 'Plant Phenomics, Q1, IF=8.2',
+    link: 'https://doi.org/10.1016/j.plaphe.2026.100315',
     status: 'Accepted',
   },
   {

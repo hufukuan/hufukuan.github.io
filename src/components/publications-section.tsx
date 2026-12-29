@@ -11,11 +11,25 @@ export default function PublicationsSection() {
           <div className="flex items-start gap-4">
             <div className="min-w-0">
               <p className="text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-                {pub.authors}{' '}
+                {pub.authors}
+                {pub.year && ` (${pub.year}).`}{' '}
                 <span className="font-semibold text-slate-900 dark:text-slate-50">
-                  &ldquo;{pub.title}&rdquo;
+                  {pub.link ? pub.title : <>&ldquo;{pub.title}&rdquo;</>}
                 </span>
-                {pub.info && <span className="italic">, {pub.info}</span>}
+                {pub.info && <span className="italic">. {pub.info}</span>}
+                {pub.link && (
+                  <>
+                    .{' '}
+                    <a
+                      href={pub.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="break-all text-purple-600 underline decoration-purple-300 underline-offset-2 transition hover:text-purple-800 dark:text-purple-400 dark:decoration-purple-700 dark:hover:text-purple-300"
+                    >
+                      {pub.link}
+                    </a>
+                  </>
+                )}
               </p>
               {pub.status && (
                 <span className="mt-3 inline-block rounded-full bg-purple-50 px-3 py-1 text-xs font-semibold text-purple-700 dark:bg-purple-900/30 dark:text-purple-400">

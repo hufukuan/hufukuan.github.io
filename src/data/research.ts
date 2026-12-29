@@ -7,6 +7,9 @@ export interface ResearchItem {
   /** 点击按钮后在弹窗中阅读的 PDF 路径 */
   pdfUrl?: string;
   pdfLabel?: string;
+  /** 点击按钮后直接跳转的外部链接 */
+  linkUrl?: string;
+  linkLabel?: string;
   description: string[];
 }
 
@@ -17,7 +20,7 @@ export const researches: ResearchItem[] = [
       'An analytically accelerated 3D forest radiative transfer model integrating LAI, biochemistry, and soil reflectance',
     period: 'Dec. 2025 - Present',
     image: '/research/accelerated-model.png',
-    pdfUrl: '/research/acceleratedmodel.pdf',
+    pdfUrl: '/research/LAImodel.pdf',
     pdfLabel: 'Read Full Paper',
     description: [
       'Developed an analytical acceleration framework for 3D RTM based on the four-stream radiative transfer theory and the Beer–Lambert law, establishing analytical relationships between canopy reflectance, LAI, leaf properties, and soil reflectance.',
@@ -41,8 +44,8 @@ export const researches: ResearchItem[] = [
       'Retrieval of LAI and chlorophyll content over heterogeneous apple orchards using a 3D radiative transfer model acceleration algorithm and PlanetScope imagery',
     period: 'Jun. 2024 - Jun. 2025',
     image: '/research/appletree.png',
-    pdfUrl: '/research/appletree.pdf',
-    pdfLabel: 'Read Full Paper',
+    linkUrl: 'https://www.sciencedirect.com/science/article/pii/S2643651526001524',
+    linkLabel: 'Read Full Paper',
     description: [
       'Developed an accelerated 3D RTM incorporating explicit woody structures, substantially reducing near-infrared simulation errors while maintaining the accuracy of complex 3D canopy simulations.',
       'Compared 1D (PROSAIL) and 3D radiative transfer models, coupled with Neural Networks (NN) and Vegetation Indices (VIs), to evaluate their accuracy in estimating LAI and chlorophyll from PlanetScope SuperDove imagery.',

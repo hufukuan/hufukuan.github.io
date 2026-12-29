@@ -51,6 +51,22 @@ export default function ResearchSection() {
                 </ul>
               )}
 
+              {research.linkUrl && (
+                <a
+                  href={research.linkUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-5 inline-flex items-center gap-2 rounded-full bg-emerald-600 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:bg-emerald-700 hover:shadow-md hover:shadow-emerald-600/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 dark:bg-emerald-600 dark:hover:bg-emerald-500"
+                >
+                  <PdfIcon className="h-4 w-4" />
+                  {research.linkLabel ?? 'Read Full Paper'}
+                  <svg className="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6" />
+                    <path d="M15 3h6v6M10 14L21 3" />
+                  </svg>
+                </a>
+              )}
+
               {research.pdfUrl && (
                 <Dialog>
                   <DialogTrigger asChild>

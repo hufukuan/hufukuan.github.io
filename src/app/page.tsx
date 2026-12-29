@@ -95,14 +95,14 @@ export default function Home() {
             <EducationTabs />
           </section>
 
-          <section id="research" className="scroll-mt-24">
-            <SectionTitle bar="bg-emerald-600 dark:bg-emerald-500">Research Experiences</SectionTitle>
-            <ResearchSection />
-          </section>
-
           <section id="publications" className="scroll-mt-24">
             <SectionTitle bar="bg-purple-600 dark:bg-purple-500">Publications</SectionTitle>
             <PublicationsSection />
+          </section>
+
+          <section id="research" className="scroll-mt-24">
+            <SectionTitle bar="bg-emerald-600 dark:bg-emerald-500">Research Experiences</SectionTitle>
+            <ResearchSection />
           </section>
 
           <section id="conferences" className="scroll-mt-24">

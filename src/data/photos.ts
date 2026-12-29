@@ -1,4 +1,4 @@
-// 相册配置 —— 按 Photos 文件夹中的顺序（1–9）展示
+// 相册配置 —— 按 Photos 文件夹中的顺序（1–10）展示
 export interface PhotoItem {
   src: string;
   caption: string;
@@ -40,5 +40,9 @@ export const photos: PhotoItem[] = [
   {
     src: '/photos/9.jpg',
     caption: 'Oral presentation — Natural Hazards Remote Sensing session',
+  },
+  {
+    src: '/photos/10.png',
+    caption: 'AGU Annual Meeting — with a senior researcher beside the accelerated 3D RTM poster',
   },
 ];

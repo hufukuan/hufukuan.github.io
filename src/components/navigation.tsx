@@ -4,8 +4,8 @@ import { useState, useEffect } from 'react';
 
 const navItems = [
   { label: 'Education', id: 'education' },
-  { label: 'Research', id: 'research' },
   { label: 'Publications', id: 'publications' },
+  { label: 'Research', id: 'research' },
   { label: 'Conferences', id: 'conferences' },
   { label: 'Awards', id: 'awards' },
   { label: 'Service', id: 'service' },
